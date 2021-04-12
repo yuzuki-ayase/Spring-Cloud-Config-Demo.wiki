@@ -1,5 +1,7 @@
 Config files in Git repo, the yaml file will be like:
 
+## Git-Based
+
 ```
 server.port: 8888
 spring.cloud.config.server.git:
